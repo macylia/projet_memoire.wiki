@@ -24,7 +24,7 @@ Le résultat de la commande devrait être comme suit :
 **Successfully installed XlsxWriter openpyxl xlrd xlwt**
 
 ### Input : 
-Pour chaque algorithme un fichier data.xlsx existe déjà pré-rempli, et pourrais être éditer à votre guise.
+Pour chaque algorithme un fichier **data.xlsx** existe déjà pré-rempli, et pourrais être éditer à votre guise.
 
 
 ### How to Run : 
