@@ -7,7 +7,7 @@ Ce repos contient 3 dossiers :
 
 
 ### Pré-requis:
-* Python déjà installé
+* **Python** déjà installé
 
 ### Installation: 
 Pour installer les 4 bibliotheques requises :
@@ -33,7 +33,7 @@ en se plaçant à la racine du repos
 2. Pour Run l'algo Somme pondérée : `python Somme_ponderee/tri_sp_macylia_clean.py`
 
 ### Résultat : 
-Le résultat sera affiché sur la console et aussi exporté vers le fichier resultat.xlsx.
+Le résultat sera affiché sur la console et aussi exporté vers le fichier **resultat.xlsx**.
 
 
 
